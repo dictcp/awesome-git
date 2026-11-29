@@ -73,6 +73,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [Fork](https://git-fork.com) - An awesome and free git client for macOS and Windows
 * [TortoiseGit](https://tortoisegit.org/) - an easy-to-use Git client on Windows. well-integrated with Windows Explorer.
 * [SmartGit](https://www.syntevo.com/smartgit/) - a commercial comprehensive SCM client with Git, SVN, Mercurial. cross-platform (works on Windows, Mac and Linux)
+* [GitSleek](https://gitsleek.com/) - a smooth desktop Git client for Windows, macOS and Linux, written in C++ and drawn on the GPU. Free to evaluate with no time limit; paid license
 * [RabbitVCS](http://rabbitvcs.org/) - TortoiseSVN inspired graphic tool for version control systems, with Nautilus and Thunar integration
 * [gitg](https://wiki.gnome.org/Apps/Gitg/) - a open-source GTK+ GUI client
 * [git-cola](https://git-cola.github.io/) - a cross-platform Git GUI client
