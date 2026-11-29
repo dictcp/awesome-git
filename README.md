@@ -153,6 +153,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [lefthook](https://github.com/evilmartians/lefthook) - fast and powerful Git hooks manager for any type of project.
 * [Mookme](https://github.com/Escape-Technologies/mookme) - A simple and easy-to-use, yet powerful and language agnostic git hook for monorepos.
 * [quickhook](https://github.com/dirk/quickhook) - a fast, Unix'y, opinionated Git hook runner.
+* [Destiny Pre-Commit Hooks](https://github.com/karany97/destiny) - zero-dependency `.pre-commit-hooks.yaml` security suite checking Unicode BiDi Trojan Source characters, MCP manifests, CycloneDX SBOMs, and DOIs.
 * more on https://githooks.com/
 
 ## Tools
