@@ -99,6 +99,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [BitBucket](https://bitbucket.org/) - well-known for its free private repository (5 user max).
 * [Jetbrains Space](https://www.jetbrains.com/space/) - Jetbrains all-in-one solution for software teams, with IM, ticket tracking, source control.
 * [GitLab.com](https://about.gitlab.com/gitlab-com/) - a free Git repository hosting service served by GitLab EE. Unlimited repositories and private collaborators
+* [Upstream](https://upstream.codes/) - Git hosting built for AI agents: free public and private repositories, merge queues and CODEOWNERS, and a GitHub-compatible API.
 * [Azure DevOps](https://azure.microsoft.com/en-us/services/devops/) - cloud service for software development formerly known as Visual Studio Team Services, Visual Studio Online and Team Foundation Service Preview
 * [AWS CodeCommit](https://aws.amazon.com/codecommit/) - a SaaS service provided by Amazon Web Service on high availability infrastructure
 * [Kiln](https://www.fogcreek.com/kiln/) - paid Git repository hosting service
