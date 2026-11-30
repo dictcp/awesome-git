@@ -56,6 +56,9 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [Git Cherry-pick and its usages](https://www.loginradius.com/blog/async/git-cherry-pick/) - A blog explaining how command git cherry-pick works.
 * [The ultimate guide to <code>.gitignore</code>](https://github.com/groda/the_ultimate_gitignore_guide) All about `.gitignore`.
 * [No Bullsh\*t Git](https://maciejb2k.github.io/no-bs-git/) - free and complete explanation of git internals and the `.git/` directory.
+* [Oh My Git!](https://ohmygit.org/) - open source game for learning Git, played with command cards over a live view of the repository
+* [Githug](https://github.com/Gazler/githug) - game that teaches Git level by level, with each level checked in your own terminal
+* [Breakpoint: Git games](https://breakpoint.games/skills/git) - hand-reviewed list of games for learning Git, from Learn Git Branching in the browser to terminal games like git-gud, with links checked every 12 hours
 
 ## Style Guide
 *Style guide when you work with git*
