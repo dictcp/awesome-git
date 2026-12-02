@@ -117,6 +117,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [onedev](https://github.com/theonedev/onedev) - Self-hosted Git Server with Kanban and CI/CD
 * [Harness Open Source](https://developer.harness.io/docs/open-source) - Open Source code hosting with secret scanning based on Gitleaks. Self-hosted and Apache-2.0 license.
 * [GitBucket](https://github.com/takezoe/gitbucket/) - a GitHub clone powered by Scala.
+* [kibotos](https://github.com/adarshba/kibotos) - a self-hosted Git forge in Rust with pull requests, CI and webhooks.
 * [GitBlit](http://gitblit.com/) - Pure Java Stack for managing, view, and serving Git repositories.
 * [Apache Allura](https://allura.apache.org/) - an open source implementation of project hosting platform
 * ~~[Phabricator](https://www.phacility.com/) - an integrated set of powerful tools to help companies build higher quality software~~
