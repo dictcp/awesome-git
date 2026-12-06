@@ -183,6 +183,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [gitbackup](https://github.com/amitsaha/gitbackup) - a tool to backup your Bitbucket, GitHub and GitLab repositories.
 * [soba](https://github.com/jonhadfield/soba) - scheduled backups of repositories from popular providers with change detection.
 * [tig](https://github.com/jonas/tig) - text-mode interface for git.
+* [github-platform-status-mcp](https://github.com/theluckystrike/github-platform-status-mcp) - live GitHub operational status, component health, incident timelines, and maintenance windows over MCP.
 
 ## Extensions
 *Git is designed for source control management. but people extend the idea and push version control to everywhere*
