@@ -88,7 +88,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [Gittyup](https://github.com/Murmele/Gittyup) - a graphical Git client designed to help you understand and manage your source code history.
 * [GitComet](https://github.com/Auto-Explore/GitComet) - Fast git gui, Windows, macOs, Linux, written in Rust
 * [gitj (Git Journey)](https://github.com/roblillack/gitj) - Fast, small, cross-platform GUI git client (gitk/git-gui style) with image diff support
-* [GitPico](https://github.com/WillSuo-Github/GitPico) - Open-source native SwiftUI Git client for macOS with hunk/line staging, interactive rebase, worktrees, and local recovery.
+* [GitPico](https://github.com/WillSuo-Github/GitPico) - Free, source-available native SwiftUI Git client for macOS with hunk/line staging, interactive rebase, worktrees, and local recovery.
 
 ## Repository Hosting
 *People have plenty of options to host their source code*
