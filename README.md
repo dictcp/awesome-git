@@ -183,6 +183,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [gitbackup](https://github.com/amitsaha/gitbackup) - a tool to backup your Bitbucket, GitHub and GitLab repositories.
 * [soba](https://github.com/jonhadfield/soba) - scheduled backups of repositories from popular providers with change detection.
 * [tig](https://github.com/jonas/tig) - text-mode interface for git.
+* [commit-cinema](https://github.com/joey-zhou/commit-cinema) - zero-FFmpeg, 100% local 60fps WebGL2 Git repository architecture & milestone visualizer with Human vs AI attribution and direct MP4/WebM/GIF export.
 
 ## Extensions
 *Git is designed for source control management. but people extend the idea and push version control to everywhere*
