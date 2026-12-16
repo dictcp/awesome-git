@@ -88,6 +88,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [Gittyup](https://github.com/Murmele/Gittyup) - a graphical Git client designed to help you understand and manage your source code history.
 * [GitComet](https://github.com/Auto-Explore/GitComet) - Fast git gui, Windows, macOs, Linux, written in Rust
 * [gitj (Git Journey)](https://github.com/roblillack/gitj) - Fast, small, cross-platform GUI git client (gitk/git-gui style) with image diff support
+* [Gitsu](https://github.com/jrmy-dev/gitsu) - Free, open source Git client for Windows, macOS and Linux with a commit graph, interactive rebase and a three-way merge tool. Built with Rust and Tauri.
 
 ## Repository Hosting
 *People have plenty of options to host their source code*
