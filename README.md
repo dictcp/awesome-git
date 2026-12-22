@@ -171,7 +171,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [git-extra-commands](https://github.com/unixorn/git-extra-commands) - Another collection of useful git commands.
 * [git-follow](https://github.com/nickolasburr/git-follow) - a tool for following lifetime changes of a file throughout the history of a Git repository.
 * [Gitrob](https://github.com/michenriksen/gitrob) - a command line tool to find sensitive information lingering in publicly available files on GitHub
-* [gitFS](https://www.presslabs.com/gitfs/) - a FUSE file system that fully integrates with git
+* [GitFS](https://gitfs.md/) - a Rust fork of [Presslabs GitFS](https://github.com/presslabs/gitfs) that mounts a Git branch as a directory and automatically commits and pushes edits.
 * [Gitless](https://gitless.com/) - an experimental version of Git that changes some of Git's underlying concepts
 * [ghq](https://github.com/motemen/ghq) — Organization for remote repositories
 * [bash-git-prompt](https://github.com/magicmonty/bash-git-prompt) - An informative and fancy bash prompt for Git users
