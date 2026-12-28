@@ -56,6 +56,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [Git Cherry-pick and its usages](https://www.loginradius.com/blog/async/git-cherry-pick/) - A blog explaining how command git cherry-pick works.
 * [The ultimate guide to <code>.gitignore</code>](https://github.com/groda/the_ultimate_gitignore_guide) All about `.gitignore`.
 * [No Bullsh\*t Git](https://maciejb2k.github.io/no-bs-git/) - free and complete explanation of git internals and the `.git/` directory.
+* [Git is really cool, actually](https://depot.dev/blog/git-is-really-cool-actually) - A walk through what happens on the wire during `git fetch`, and how packfiles keep it small.
 
 ## Style Guide
 *Style guide when you work with git*
