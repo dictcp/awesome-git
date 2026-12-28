@@ -66,6 +66,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 *Git clients are available on every platform, from mainframe to your mobile device*
 
 * [GitHub Desktop](https://desktop.github.com/) - Git Client by GitHub. works with GitHub and GitHub Enterprise seamlessly
+* [Oxel](https://github.com/froziiik/Oxel) - An open-source desktop Git client with GitHub notifications and pull request reviews for macOS, Windows and Linux (preview).
 * [SourceTree](https://www.sourcetreeapp.com/) - free (in-beer) GUI client. Windows and Mac only
 * [Tower](https://www.git-tower.com/) - a popular non-free Git GUI client. Mac and Windows
 * [GitKraken](https://www.gitkraken.com/) - a cross Git client for Windows, Mac & Linux. Electron based. Free for non-commercial use and paid Pro version is available.
