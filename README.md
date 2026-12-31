@@ -88,6 +88,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [Gittyup](https://github.com/Murmele/Gittyup) - a graphical Git client designed to help you understand and manage your source code history.
 * [GitComet](https://github.com/Auto-Explore/GitComet) - Fast git gui, Windows, macOs, Linux, written in Rust
 * [gitj (Git Journey)](https://github.com/roblillack/gitj) - Fast, small, cross-platform GUI git client (gitk/git-gui style) with image diff support
+* [Git Light](https://github.com/ftuyama/git-light) - Free, open-source desktop Git client for macOS, Windows and Linux with a commit graph, staging, interactive rebase and a three-way conflict workspace
 
 ## Repository Hosting
 *People have plenty of options to host their source code*
