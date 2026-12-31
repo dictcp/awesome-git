@@ -165,6 +165,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [gitwalk](https://github.com/pazdera/gitwalk) - Bulk processing of git repos
 * [gr](http://mixu.net/gr/) - a tool for managing multiple git repositories
 * [BFG Repo-Cleaner](https://rtyley.github.io/bfg-repo-cleaner/) - a simpler, faster alternative to git-filter-branch for cleansing bad data out of your Git repository history
+* [CloneCheck](https://github.com/chaucong0/CloneCheck) - checks Git repositories for filenames and case conflicts that can break a Windows checkout
 * [GitIgnore Collection](https://github.com/github/gitignore) - collection of gitignore files for various programming language
 * [etckeeper](https://etckeeper.branchable.com/) - a collection of tools to let /etc be stored in a git repository
 * [git-extras](https://github.com/tj/git-extras) – git utilities adding useful git commands.
