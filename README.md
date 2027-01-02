@@ -77,6 +77,7 @@ Pull requests on interesting tools/projects/resources are welcome.
 * [gitg](https://wiki.gnome.org/Apps/Gitg/) - a open-source GTK+ GUI client
 * [git-cola](https://git-cola.github.io/) - a cross-platform Git GUI client
 * [SGit](https://github.com/sheimi/SGit) - Git client for Android 4.x
+* [RepoYeti](https://repoyeti.com/) - self-hosted Rust daemon + mobile PWA for running git on your computer from any phone or browser, with Monaco diffs, AI Smart Commit, MCP approval gates, and guardrails (no force-push, fast-forward-only pulls). Free for personal and nonprofit use; commercial license available.
 * [Ungit](https://github.com/FredrikNoren/ungit) - The easiest way to use git. On any platform. Anywhere.
 * [GitUp](http://gitup.co) - a clean, minimal Git client. Mac only.
 * [GitExtensions](https://gitextensions.github.io/) - a shell extension, a Visual Studio 2010-2015 plugin and a standalone Git repository tool.
